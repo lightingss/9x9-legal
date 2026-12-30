@@ -10,64 +10,164 @@
 <div class="wrap">
 <header>
   <div class="brand">9x9 · 乘法口诀训练<small>TIMES TABLES · SPEAK TO ANSWER</small></div>
-  <nav><a href="index.html">首页 / Home</a><a href="support.html">支持 / Support</a></nav>
+  <nav><a href="index.html">首页 / Home</a><a href="support.html">支持 / Support</a><a href="licenses.html">开源许可 / Licenses</a></nav>
 </header>
 <h1>隐私政策 / Privacy Policy</h1>
-<p class="muted">应用 / App: 9x9（乘法口诀训练 / Times Tables Trainer）<br>生效日期 / Effective: 2026-11-01</p>
+<p class="muted">应用 / App: 9x9（乘法口诀训练 / Times Tables Trainer）<br>生效日期 / Effective: 2026-11-30 · 更新 / Updated: 2026-12-30</p>
 
 <div class="card">
-<h2>一、我们不收集任何个人数据</h2>
-<p>本应用完全离线运行。我们不收集、不存储、不上传任何个人信息、设备标识、位置、通讯录或使用统计。应用内没有账号系统、没有广告、没有第三方分析 SDK。</p>
+<h2>一、概述</h2>
+<p>9x9 是一次性买断、无广告、无内购的乘法口诀训练应用。我们不收集姓名、邮箱、电话号码、通讯录、精确位置等可直接识别身份的信息，应用内没有账号系统。</p>
+<p>为了解应用稳定性与基本使用情况，应用提供<strong>可选的匿名使用统计与崩溃诊断</strong>，由 Google Firebase 提供。该功能<strong>默认关闭</strong>，只有你（或家长/监护人按住确认 3 秒）在主菜单的隐私按钮中主动开启后才会采集；你可以随时关闭。这些数据不与你的身份关联，不用于跨 App 追踪，也不用于广告。</p>
+<p>应用还提供一个<strong>完全自愿</strong>的语音数据捐赠入口（声音酒馆网页），只有你在网页中明确同意后才会录制并上传数字读音，用于改进语音识别。详见第三节。</p>
 
-<h2>二、麦克风权限的用途</h2>
-<p>本应用申请麦克风权限，仅用于<strong>在设备本地识别您口述的数字答案</strong>：</p>
+<h2>二、麦克风权限与本地识别</h2>
+<p>本应用申请麦克风权限，用于<strong>在设备本地识别您口述的数字答案</strong>：</p>
 <ul>
   <li>音频在设备内实时处理，用于语音识别；</li>
-  <li><strong>不录音、不保存、不上传</strong>任何音频；</li>
+  <li><strong>应用内不录音、不保存、不上传</strong>任何音频；</li>
+  <li>识别文本仅在设备内用于判定，不写入日志、不上传；</li>
   <li>关闭应用或停止监听后，音频立即停止处理。</li>
 </ul>
-<p>语音是本应用唯一的输入方式；如果拒绝麦克风权限，将无法作答。</p>
+<p>如果你主动打开“声音酒馆”网页并同意捐赠，网页会按第三节的规则录制/上传你主动说出的数字读音；这不影响应用内的本地识别。</p>
 
-<h2>三、调试信息</h2>
-<p>开发测试版本可能向开发者的局域网调试工具发送运行日志（不包含音频内容与个人信息）；该功能仅在检测到开发者的调试服务时启用。正式发布版本中该服务不存在，应用不会发送任何数据。</p>
+<h2>三、可选的语音数据捐赠（声音酒馆）</h2>
+<p>主菜单有一个可选的“帮助我们改进语音识别”入口；点击后会打开独立的 <strong>9x9 声音酒馆</strong>网页：<a href="https://vsoho.work/voice/">https://vsoho.work/voice/</a>（<a href="https://vsoho.work/voice/privacy">隐私说明</a>）。</p>
+<p>只有你在该网页中主动勾选同意后，网页才会：</p>
+<ul>
+  <li>录制你主动说出的少量数字读音（16 kHz 单声道 WAV）；</li>
+  <li>记录所选语言、目标数字、录音质量指标、提交时间，以及仅对本次录音有效的一次性删除凭证的哈希（不保存长期用户 ID、用户档案或跨访问标识）；录音仍可能含有可识别特征，不承诺绝对匿名；</li>
+  <li>将录音保存在访问受控的服务器，仅用于训练、评估和改进 9x9 的语音识别模型。</li>
+</ul>
+<p>承诺：不用于广告、跨 App 追踪、声音克隆、公开播放或出售；不收集姓名、邮箱、电话、账号或精确位置。拒绝或退出不影响游戏。本语音捐赠计划严格限年满18周岁的成年人参与。任何未满18周岁的人士均不得参与，包括在父母或监护人同意的情况下。我们不收集、不接受、不保留任何未成年人的语音样本。原始录音与转写最长保存 24 个月（到期自动删除）；可在声音酒馆用该轮的一次性删除凭证删除仍保存的原始录音（<a href="https://vsoho.work/voice/delete">https://vsoho.work/voice/delete</a>），或发邮件至 <a href="mailto:chinagdh@163.com">chinagdh@163.com</a>。已进入模型训练的录音无法从已训练完成的模型中逐条回滚。</p>
 
-<h2>四、儿童隐私</h2>
-<p>本应用不收集任何用户（包括儿童）的个人信息，符合儿童在线隐私保护的基本要求。</p>
+<h2>四、匿名使用统计与崩溃诊断</h2>
+<p>匿名统计与崩溃诊断<strong>默认关闭</strong>。只有你（或家长/监护人按住确认 3 秒）在主菜单右上角的隐私按钮（i）中主动开启后，才会通过 Google Firebase Analytics / Crashlytics 收集以下匿名或去标识化数据；你可以随时在同一面板关闭：</p>
+<ul>
+  <li>应用版本、语言、平台、设备型号、设备类型、操作系统版本；</li>
+  <li>粗略地区：由匿名化 IP 推导的国家/地区级分布，不使用 GPS 或定位服务；</li>
+  <li>使用事件：启动、关卡开始/结束、分数、星级、失误/超时、教程完成、局中退出、语言切换；</li>
+  <li>Game Center 登录是否成功、是否打开排行榜/挑战；</li>
+  <li>崩溃/异常堆栈、诊断日志、安装实例标识符（如 IDFV）。</li>
+</ul>
+<p>用途：改进关卡难度、语音识别体验、修复崩溃与性能问题。关闭后不再采集；已发送的数据按 Firebase 的保留策略处理。限制：不收集广告标识符（IDFA），不进行跨 App 追踪，不投放个性化广告，不出售数据。第三方：<a href="https://firebase.google.com/support/privacy">Google Firebase</a>。</p>
+<p>开发测试版本可能向开发者的调试服务发送运行日志（不包含音频内容与识别文本）；发布版本不启用该调试服务。</p>
 
-<h2>五、第三方组件</h2>
-<p>语音识别基于开源项目 sherpa-onnx 与 ONNX Runtime，均在本机离线运行，不构成数据外传。相关许可证见应用内「开源许可」页面。</p>
+<h2>五、Game Center（可选）</h2>
+<p>iOS 版本可选择登录 Apple Game Center，使用排行榜与好友挑战：</p>
+<ul>
+  <li>登录由 Apple 处理，我们不会获得你的 Apple ID、密码或好友列表；</li>
+  <li>通关分数会提交到 Apple Game Center，用于排行榜/挑战展示；</li>
+  <li>Game Center 的数据处理适用 <a href="https://www.apple.com/legal/privacy/">Apple 的隐私政策</a>；</li>
+  <li>不登录 Game Center 不影响正常游玩。</li>
+</ul>
 
-<h2>六、变更与联系方式</h2>
+<h2>六、数据共享</h2>
+<p>我们不会出售你的数据。仅在以下必要范围内共享：Google Firebase（匿名统计与崩溃诊断）；Apple Game Center（仅在你登录后，用于排行榜与挑战）；9x9 声音酒馆服务器（仅在你主动同意捐赠后接收数字读音及配套元数据，用于语音识别模型训练/评估）。</p>
+
+<h2>七、儿童隐私</h2>
+<p>本应用不收集儿童的姓名、联系方式、照片、精确位置等个人信息，也不投放行为广告。匿名统计与崩溃诊断默认关闭、不与身份关联；粗略地区仅由国家/地区级 IP 分布推导。未满 13 岁的用户请在监护人陪同下决定是否开启。</p>
+<p>声音酒馆语音捐赠仅限年满 18 周岁的成年人参与。任何未满 18 周岁的人士均不得参与，包括在父母或监护人同意的情况下。我们不收集、不接受、不保留未成年人的语音样本；若发现未成年人录音，我们会删除。</p>
+
+<h2>八、数据保留与删除</h2>
+<ul>
+  <li>无账号系统；卸载应用即停止后续统计上报。</li>
+  <li>匿名统计/崩溃数据按 Firebase 的保留策略保存；如需删除特定诊断数据，可通过下方邮箱联系我们。</li>
+  <li>应用内麦克风音频与识别文本不保存、不上传。</li>
+  <li>声音酒馆捐赠录音保存在访问受控的服务器：原始 WAV 与转写文本最长保存 24 个月（730 天，到期自动删除）；可用该轮的一次性删除凭证在 <a href="https://vsoho.work/voice/delete">https://vsoho.work/voice/delete</a> 删除仍保存的原始录音，也可通过 <a href="mailto:chinagdh@163.com">chinagdh@163.com</a> 请求删除。已经进入模型训练的录音无法从已训练完成的模型中逐条回滚。</li>
+</ul>
+
+<h2>九、EEA/UK 权利与法律依据</h2>
+<p>如果你位于欧洲经济区（EEA）或英国：</p>
+<ul>
+  <li>可选匿名统计/崩溃诊断的法律依据是你的同意；你可以随时在主菜单隐私面板关闭。</li>
+  <li>为保障应用稳定与安全所需的崩溃诊断处理，可能基于我们的合法利益。</li>
+  <li>你有权访问、更正、删除、限制处理、反对处理、数据可携、撤回同意，并有权向当地数据保护机构投诉。</li>
+  <li>数据可能由 Google Firebase 在境外处理；我们依赖适用的跨境传输保障。</li>
+  <li>行使权利或删除请求：<a href="mailto:chinagdh@163.com">chinagdh@163.com</a>。</li>
+</ul>
+
+<h2>十、变更与联系方式</h2>
 <p>如本政策发生变更，我们会在应用更新说明中告知。联系邮箱：<a href="mailto:chinagdh@163.com">chinagdh@163.com</a></p>
 </div>
 
 <div class="en" lang="en">
-<h2>1. No personal data collection</h2>
-<p>This app runs fully offline. We do not collect, store, or transmit any personal information, device identifiers, location, contacts, or usage analytics. There are no accounts, no ads, and no third-party analytics SDKs.</p>
+<h2>1. Overview</h2>
+<p>9x9 is a one-time-purchase, ad-free, no-IAP times-tables trainer. We do not collect directly identifying information such as your name, email address, phone number, contacts, or precise location. There are no user accounts.</p>
+<p>To understand stability and basic usage, the app offers <strong>optional anonymous analytics and crash diagnostics</strong> provided by Google Firebase. This is <strong>off by default</strong> and is collected only after you (or a parent/guardian holding the confirmation for 3 seconds) turn it on in the privacy panel on the main menu; you can turn it off at any time. The data is not linked to your identity, is not used for cross-app tracking, and is not used for advertising.</p>
+<p>The app also offers a <strong>completely voluntary</strong> voice-donation entry (the Voice Saloon web page). Voice recordings are captured and uploaded only after you explicitly consent on that page, solely to improve speech recognition. See Section 3.</p>
 
-<h2>2. Microphone usage</h2>
-<p>The microphone is used solely to recognize the number you speak <strong>locally on your device</strong>:</p>
+<h2>2. Microphone and on-device recognition</h2>
+<p>The microphone is used to recognize the number you speak <strong>locally on your device</strong>:</p>
 <ul>
   <li>Audio is processed in real time on-device for speech recognition;</li>
-  <li>We do <strong>not record, store, or upload</strong> any audio;</li>
+  <li><strong>The app does not record, store, or upload</strong> any audio;</li>
+  <li>Recognized text is used only on-device for judging and is not logged or uploaded;</li>
   <li>Audio processing stops when you stop listening or close the app.</li>
 </ul>
-<p>Voice is the only input method. If microphone permission is denied, the app cannot be used to answer.</p>
+<p>If you voluntarily open the Voice Saloon page and consent to donate, that page records/uploads the number words you choose to speak under Section 3. This does not affect on-device recognition in the app.</p>
 
-<h2>3. Debug information</h2>
-<p>Development test builds may send runtime logs (no audio, no personal data) to the developer's LAN debug tool. This is enabled only when the developer's debug service is detected. Release builds ship without any such service and send nothing.</p>
+<h2>3. Optional voice donation (Voice Saloon)</h2>
+<p>The main menu has an optional “Help improve speech recognition” entry. It opens the separate <strong>9x9 Voice Saloon</strong> web page: <a href="https://vsoho.work/voice/">https://vsoho.work/voice/</a> (<a href="https://vsoho.work/voice/privacy">privacy note</a>).</p>
+<p>Only after you actively tick the consent box on that page will it:</p>
+<ul>
+  <li>Record a small number of number words you choose to speak (16 kHz mono WAV);</li>
+  <li>Record the selected language, target number, audio-quality metrics, submission time, and the hash of a one-time delete code for that round only (no persistent user ID, profile or cross-session identifier); recordings may still contain identifying characteristics, so we do not promise absolute anonymity;</li>
+  <li>Store the recordings on an access-controlled server, used solely to train, evaluate and improve 9x9's speech-recognition model.</li>
+</ul>
+<p>Promise: no advertising, cross-app tracking, voice cloning, public playback, or resale; no names, emails, phone numbers, accounts, or precise location. Declining or leaving does not affect the game. This voice contribution program is strictly limited to individuals aged 18 or older. Anyone under 18 is not permitted to participate, including with parental consent. We do not collect, accept or retain voice samples from anyone under 18. Raw recordings and transcripts are kept for at most 24 months and deleted automatically; delete the still-stored raw recordings of a round with its one-time delete code at <a href="https://vsoho.work/voice/delete">https://vsoho.work/voice/delete</a>, or email <a href="mailto:chinagdh@163.com">chinagdh@163.com</a>. Recordings already used to train a model cannot be rolled back item by item from the trained model.</p>
 
-<h2>4. Children's privacy</h2>
-<p>We do not collect personal information from any user, including children.</p>
+<h2>4. Anonymous analytics and crash diagnostics</h2>
+<p>Analytics and crash diagnostics are <strong>off by default</strong>. Only after you (or a parent/guardian holding the confirmation for 3 seconds) turn them on in the privacy panel (the “i” button at the top-right of the main menu) will the app collect the following anonymous or de-identified data through Google Firebase Analytics / Crashlytics; you can turn it off at any time in the same panel:</p>
+<ul>
+  <li>App version, language, platform, device model, device type, OS version;</li>
+  <li>Coarse region: country/region-level distribution derived from a masked IP address; no GPS or Location Services;</li>
+  <li>Usage events: app start, level start/end, score, stars, mistakes/timeouts, tutorial completion, run abandonment, language changes;</li>
+  <li>Whether Game Center sign-in succeeded and whether the leaderboard/challenge was opened;</li>
+  <li>Crash/exception stack traces, diagnostic logs, and an installation identifier (such as IDFV).</li>
+</ul>
+<p>Purposes: improve level difficulty, speech-recognition experience, and fix crashes/performance issues. After you turn it off, no further data is collected; data already sent is handled under Firebase retention policies. Limits: no advertising identifier (IDFA), no cross-app tracking, no personalized ads, and no sale of data. Third party: <a href="https://firebase.google.com/support/privacy">Google Firebase</a>.</p>
+<p>Development test builds may send runtime logs (no audio, no recognized text) to the developer's debug service. Release builds do not enable that service.</p>
 
-<h2>5. Third-party components</h2>
-<p>Speech recognition uses the open-source projects sherpa-onnx and ONNX Runtime, both running locally. See the in-app "Open Source Licenses" page.</p>
+<h2>5. Game Center (optional)</h2>
+<p>The iOS version optionally supports Apple Game Center leaderboards and friend challenges:</p>
+<ul>
+  <li>Sign-in is handled by Apple; we do not receive your Apple ID, password, or friend list;</li>
+  <li>Completed-run scores are submitted to Apple Game Center for leaderboards/challenges;</li>
+  <li>Game Center data is governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>;</li>
+  <li>You can play normally without signing in.</li>
+</ul>
 
-<h2>6. Changes &amp; contact</h2>
+<h2>6. Data sharing</h2>
+<p>We do not sell your data. We share only as necessary: Google Firebase for anonymous analytics and crash diagnostics; Apple Game Center for leaderboards/challenges, only after you sign in; the 9x9 Voice Saloon server receives number-word recordings and related metadata only after you explicitly consent to donate, solely for speech-recognition model training/evaluation.</p>
+
+<h2>7. Children's privacy</h2>
+<p>We do not collect children's names, contact details, photos, precise location, or other personal information, and we do not serve behavioral ads. Anonymous analytics and crash diagnostics are off by default and are not linked to identity; coarse region is only a country/region-level IP-derived distribution. Users under 13 should decide with a parent or guardian.</p>
+<p>Voice Saloon voice donation is strictly limited to individuals aged 18 or older. Anyone under 18 is not permitted to participate, including with parental consent. We do not collect, accept or retain voice samples from anyone under 18; if we learn that a minor's recording was submitted, we delete it.</p>
+
+<h2>8. Retention and deletion</h2>
+<ul>
+  <li>No accounts; uninstalling the app stops further telemetry.</li>
+  <li>Anonymous analytics/crash data is retained according to Firebase retention policies. To request deletion of specific diagnostic data, contact us.</li>
+  <li>In-app microphone audio and recognized text are never stored or uploaded.</li>
+  <li>Voice Saloon raw WAV files and transcripts are kept on an access-controlled server for at most 24 months (730 days), then deleted automatically. Delete the still-stored raw recordings of a round with its one-time delete code at <a href="https://vsoho.work/voice/delete">https://vsoho.work/voice/delete</a>, or request deletion via <a href="mailto:chinagdh@163.com">chinagdh@163.com</a>. Recordings already used for model training cannot be rolled back item by item from the trained model.</li>
+</ul>
+
+<h2>9. EEA/UK rights and legal bases</h2>
+<p>If you are in the EEA or UK:</p>
+<ul>
+  <li>The legal basis for optional analytics/crash diagnostics is your consent; you can withdraw it at any time in the privacy panel.</li>
+  <li>Processing needed for crash diagnostics and security may rely on our legitimate interests in keeping the app stable and secure.</li>
+  <li>You have the right to access, rectify, erase, restrict, object, data portability, withdraw consent, and lodge a complaint with your local supervisory authority.</li>
+  <li>Data may be processed by Google Firebase outside your country; we rely on applicable transfer safeguards.</li>
+  <li>Contact for requests: <a href="mailto:chinagdh@163.com">chinagdh@163.com</a>.</li>
+</ul>
+
+<h2>10. Changes &amp; contact</h2>
 <p>Material changes will be noted in the app's release notes. Contact: <a href="mailto:chinagdh@163.com">chinagdh@163.com</a></p>
 </div>
 
-<footer>Contact: <a href="mailto:chinagdh@163.com">chinagdh@163.com</a> · Last updated: 2026-11-01</footer>
+<footer>Contact: <a href="mailto:chinagdh@163.com">chinagdh@163.com</a> · Last updated: 2026-12-30</footer>
 </div>
 </body>
 </html>
